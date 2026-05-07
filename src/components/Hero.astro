@@ -50,7 +50,6 @@
   import { ScrollTrigger } from 'gsap/ScrollTrigger';
   gsap.registerPlugin(ScrollTrigger);
   window.addEventListener('load', () => {
-    // Enhanced settings with optimized values
     const settings = {
       lineCount: 35,
       lineWidth: 0.02,
@@ -73,10 +72,7 @@
       lineColorA: new THREE.Color(0xffffff),
       lineColorB: new THREE.Color(0x88ccff)
     };
-
-    // Improved noise and utility functions
     const helperFunctions = `
-    // Classic hash function
     float hash(float n) { 
       return fract(sin(n) * 43758.5453123); 
     }
